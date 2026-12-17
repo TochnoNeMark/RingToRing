@@ -1,0 +1,8 @@
+[
+  {
+    "Name": "Default",
+    "RingRadius": 100.0,
+    "CenterDistance": 400.0,
+    "AttackPeriod": 3.0
+  }
+]

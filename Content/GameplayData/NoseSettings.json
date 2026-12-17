@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "Default",
+    "MinBullets": 6,
+    "MaxBullets": 10,
+    "ShotInterval": 0.25,
+    "AttackPeriod": 3.0,
+    "RedChance": 70,
+    "BlueChance": 25,
+    "WhiteChance": 5
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "Name": "Default",
+    "AimDuration": 3.0,
+    "AttackDuration": 5.0,
+    "BulletsPerSecond": 60,
+    "AttackCooldown": 5.0
+  }
+]

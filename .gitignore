@@ -1,0 +1,29 @@
+# Unreal Editor and packaged output
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+/Builds/
+
+# Generated IDE files and machine-local state
+/.idea/
+/.vs/
+/.vscode/
+/*.sln
+/*.slnx
+/*.code-workspace
+/*.xcodeproj/
+/*.xcworkspace/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+Thumbs.db
+.DS_Store
+
+# Local secrets and Python bytecode
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]

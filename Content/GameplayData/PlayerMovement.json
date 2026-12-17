@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "Default",
+    "MoveSpeed": 350.0,
+    "SlowedMoveSpeed": 175.0,
+    "MaxHP": 100.0,
+    "HitInvulnerabilityDuration": 1.0,
+    "SpotlightRadius": 200.0,
+    "ParryTargetRadius": 1000.0,
+    "ParryCooldown": 1.0
+  }
+]

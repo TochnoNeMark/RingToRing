@@ -1,0 +1,9 @@
+[
+  {
+    "Name": "Default",
+    "LightRadius": 40.0,
+    "SpeedMagnitude": 500.0,
+    "Damage": 10.0,
+    "AimAngle": 45.0
+  }
+]

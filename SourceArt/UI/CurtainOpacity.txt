@@ -1,0 +1,12 @@
+// T_Curtain (5440 x 3060). UV = TexCoord[0], Side = 0 (left) or 1 (right).
+// Sample the hand-drawn seam at 17 equally spaced heights.
+const float seamX[17] = {
+    2701.0, 2729.0, 2733.75, 2736.75, 2708.25, 2684.0, 2672.75, 2682.25,
+    2707.0, 2739.5, 2749.5, 2757.0, 2756.0, 2724.0, 2698.25, 2703.5, 2724.25
+};
+float row = saturate(UV.y) * 16.0;
+int i = min(15, (int)row);
+float edge = lerp(seamX[i], seamX[i + 1], row - i) + 0.5;
+float distanceToEdge = (UV.x * 5440.0 - edge) * (Side >= 0.5 ? 1.0 : -1.0);
+// Feather outwards so the closed panels never leave a transparent gap.
+return saturate(1.0 + distanceToEdge / max(fwidth(distanceToEdge), 0.001));
